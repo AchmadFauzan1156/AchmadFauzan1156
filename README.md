@@ -27,7 +27,7 @@
                        Motto     pelan-pelan asal konsisten
 ```
 
-> **TL;DR** — hati di hardware, tangan di software. I like knowing how things connect, dari kabel sampai kode.
+> **TL;DR** - hati di hardware, tangan di software. I like knowing how things connect, dari kabel sampai kode.
 
 <br/>
 
