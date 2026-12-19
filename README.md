@@ -1,14 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0f5132,100:3fb950&height=210&section=header&text=Achmad%20Fauzan&fontColor=e6edf3&fontSize=58&fontAlignY=36&desc=packets%20in%20%C2%B7%20insights%20out&descSize=17&descAlignY=57&animation=fadeIn" alt="Achmad Fauzan" width="100%">
+<img src="assets/header.svg" alt="Achmad Fauzan - packets in, insights out" width="100%">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=3FB950&center=true&vCenter=true&width=680&lines=%24+whoami;mahasiswa+UNNES+yang+doyan+ngoprek;%24+cat+interests.txt;networking+%7C+hardware+%7C+data+%7C+software;%24+echo+%22selamat+datang%2C+enjoy+your+stay%22" alt="terminal intro" />
+  <img src="assets/terminal.svg" alt="$ whoami: mahasiswa UNNES yang doyan ngoprek" width="680" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-online-3fb950?style=for-the-badge&labelColor=0d1117" alt="status" />
   <img src="https://img.shields.io/badge/base-Jawa_Tengah,_ID-d29922?style=for-the-badge&labelColor=0d1117" alt="base" />
   <img src="https://img.shields.io/badge/kampus-UNNES-58a6ff?style=for-the-badge&labelColor=0d1117" alt="kampus" />
-  <img src="https://komarev.com/ghpvc/?username=AchmadFauzan1156&style=for-the-badge&color=3fb950&label=visitors" alt="visitors" />
 </p>
 
 <br/>
@@ -270,10 +268,6 @@ PID   TASK                              STATE      NOTE
 ## 📈 `$ uptime --stats`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AchmadFauzan1156&hide_border=true&background=0D1117&ring=3FB950&fire=D29922&currStreakLabel=3FB950&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="streak" width="560" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AchmadFauzan1156/AchmadFauzan1156/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AchmadFauzan1156/AchmadFauzan1156/output/snake.svg" />
@@ -300,4 +294,4 @@ PING fauzan (github.com/AchmadFauzan1156): 56 data bytes
   <a href="https://www.linkedin.com/in/achmad-fauzan-1615b52b5"><img src="https://img.shields.io/badge/LinkedIn-Achmad_Fauzan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,55:0f5132,100:0d1117&height=110&section=footer&text=exit%200%20%C2%B7%20terima%20kasih%20sudah%20mampir&fontColor=e6edf3&fontSize=15&fontAlignY=72" alt="exit 0" width="100%">
+<img src="assets/footer.svg" alt="exit 0 - terima kasih sudah mampir" width="100%">
