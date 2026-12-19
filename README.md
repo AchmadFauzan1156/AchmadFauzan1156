@@ -282,17 +282,21 @@ PID   TASK                              STATE      NOTE
 
 ```text
 PING fauzan (github.com/AchmadFauzan1156): 56 data bytes
-64 bytes: ada ide project?        → buka issue, ayo dibahas
-64 bytes: nemu bug?               → kabari, nanti saya benerin
-64 bytes: mau ngobrol jaringan?   → gas, kapan aja
+64 bytes: tawaran magang Android?  → achmadfauzan110506@gmail.com
+64 bytes: ada ide project?         → buka issue, ayo dibahas
+64 bytes: nemu bug?                → kabari, nanti saya benerin
+64 bytes: mau ngobrol jaringan?    → Telegram @fzn1156, gas kapan aja
 
 --- fauzan ping statistics ---
-3 packets transmitted, 3 received, 0% packet loss
+4 packets transmitted, 4 received, 0% packet loss
 ```
 
 <p align="center">
   <a href="https://github.com/AchmadFauzan1156"><img src="https://img.shields.io/badge/follow-@AchmadFauzan1156-3fb950?style=for-the-badge&logo=github&labelColor=0d1117" alt="follow" /></a>
+  <a href="mailto:achmadfauzan110506@gmail.com"><img src="https://img.shields.io/badge/Email-achmadfauzan110506-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/achmad-fauzan-1615b52b5"><img src="https://img.shields.io/badge/LinkedIn-Achmad_Fauzan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="https://t.me/fzn1156"><img src="https://img.shields.io/badge/Telegram-@fzn1156-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram" /></a>
+  <a href="https://line.me/ti/p/~fzn0123"><img src="https://img.shields.io/badge/LINE-fzn0123-00C300?style=for-the-badge&logo=line&logoColor=white&labelColor=0d1117" alt="LINE" /></a>
 </p>
 
 <img src="assets/footer.svg" alt="exit 0 - terima kasih sudah mampir" width="100%">
