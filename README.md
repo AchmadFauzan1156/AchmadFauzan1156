@@ -163,33 +163,17 @@ PID   TASK                              STATE      NOTE
   <img src="assets/opengl.svg" alt="OpenGL" width="92" />
 </p>
 
-<p align="center"><b>AI · Asisten</b></p>
-
-<p align="center">
-  <img src="assets/claude.svg" alt="Claude" width="92" />
-  <img src="assets/gemini.svg" alt="Gemini" width="92" />
-  <img src="assets/chatgpt.svg" alt="ChatGPT" width="92" />
-</p>
-
-<p align="center"><b>AI · Coding</b></p>
-
-<p align="center">
-  <img src="assets/claude-code.svg" alt="Claude Code" width="92" />
-  <img src="assets/codex.svg" alt="Codex" width="92" />
-  <img src="assets/cursor.svg" alt="Cursor" width="92" />
-  <img src="assets/antigravity.svg" alt="Antigravity" width="92" />
-</p>
-
 <p align="center"><b>Editor &amp; Tools</b></p>
 
 <p align="center">
   <img src="assets/android-studio.svg" alt="Android Studio" width="92" />
-  <img src="assets/notepad.svg" alt="Notepad" width="92" />
   <img src="assets/git.svg" alt="Git" width="92" />
   <img src="assets/docker.svg" alt="Docker" width="92" />
   <img src="assets/cmake.svg" alt="CMake" width="92" />
   <img src="assets/vercel.svg" alt="Vercel" width="92" />
 </p>
+
+<p align="center"><sub>Asisten AI (Claude Code, Codex, Cursor, Antigravity, Gemini, ChatGPT) saya pakai untuk scaffolding, review, dan riset, bukan pengganti paham konsep.</sub></p>
 
 <br/>
 
