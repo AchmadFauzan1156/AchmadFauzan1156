@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 196" width="680" height="196" role="img" aria-label="$ whoami: mahasiswa UNNES yang doyan ngoprek. $ cat interests.txt: networking, hardware, data, software.">
-  <title>$ whoami - mahasiswa UNNES yang doyan ngoprek</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 196" width="680" height="196" role="img" aria-label="$ whoami: mahasiswa UNNES, aspiring Android developer. $ cat focus.txt: Kotlin, Compose, offline-first apps.">
+  <title>$ whoami - mahasiswa UNNES, aspiring Android developer</title>
   <style>
     text{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:16px}
     .p{fill:#3fb950;font-weight:600}
@@ -15,9 +15,9 @@
   <rect width="680" height="196" rx="10" fill="#0d1117" stroke="#30363d"/>
   <circle cx="20" cy="18" r="5" fill="#f85149"/><circle cx="38" cy="18" r="5" fill="#d29922"/><circle cx="56" cy="18" r="5" fill="#3fb950"/>
   <text class="l l1 p" x="20" y="58">$ whoami</text>
-  <text class="l l2 o" x="20" y="82">mahasiswa UNNES yang doyan ngoprek</text>
-  <text class="l l3 p" x="20" y="112">$ cat interests.txt</text>
-  <text class="l l4 o" x="20" y="136">networking | hardware | data | software</text>
+  <text class="l l2 o" x="20" y="82">mahasiswa UNNES · aspiring Android developer</text>
+  <text class="l l3 p" x="20" y="112">$ cat focus.txt</text>
+  <text class="l l4 o" x="20" y="136">Kotlin | Compose | offline-first apps</text>
   <text class="l l5 p" x="20" y="166">$ echo "selamat datang, enjoy your stay"</text>
   <rect class="cur" x="20" y="174" width="10" height="3" fill="#3fb950"/>
 </svg>

@@ -1,7 +1,7 @@
 <img src="assets/header.svg" alt="Achmad Fauzan - packets in, insights out" width="100%">
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="$ whoami: mahasiswa UNNES yang doyan ngoprek" width="680" />
+  <img src="assets/terminal.svg" alt="$ whoami: mahasiswa UNNES, aspiring Android developer" width="680" />
 </p>
 
 <p align="center">
@@ -18,36 +18,44 @@
        |o_o |          ─────────────────────────────────────
        |:_/ |          OS        Mahasiswa · Universitas Negeri Semarang
       //   \ \         Host      Jawa Tengah, Indonesia
-     (|     | )        Kernel    networking + hardware
-    /'\_   _/`\        Shell     data processing & software
-    \___)=(___/        Uptime    on GitHub since Aug 2024
-                       Packages  Go · Kotlin · C++ · JavaScript · Python · SQL
+     (|     | )        Focus     Android development (Kotlin · Compose)
+    /'\_   _/`\        Kernel    networking + hardware
+    \___)=(___/        Shell     backend & data processing
+                       Uptime    on GitHub since Aug 2024
+                       Packages  Kotlin · Go · Python · C++ · JavaScript · SQL
                        Motto     pelan-pelan asal konsisten
 ```
 
-> **TL;DR** - hati di hardware, tangan di software. I like knowing how things connect, dari kabel sampai kode.
+> **TL;DR** - aspiring **Android developer**. Fokus saya Kotlin & Compose; backend, networking, dan hardware saya kerjakan karena penasaran. Hati di hardware, tangan di software.
 
 <br/>
 
-## 🧬 `$ cat about.go`
+## 🧬 `$ cat About.kt`
 
-```go
-package main
+```kotlin
+data class Developer(
+    val name: String,
+    val campus: String,
+    val focus: String,
+    val alsoInto: List<String>,
+    val learning: List<String>,
+    val openTo: List<String>,
+)
 
-func main() {
-    me := Developer{
-        Name:      "Achmad Fauzan",
-        Campus:    "Universitas Negeri Semarang",
-        Interests: []string{"networking", "hardware", "mikrokontroler"},
-        DailyWork: []string{"data processing", "software development"},
-        Learning:  []string{"Golang", "Kotlin", "OpenGL"},
-        OpenTo:    []string{"kolaborasi", "diskusi", "project iseng yang serius"},
-    }
+fun main() {
+    val me = Developer(
+        name = "Achmad Fauzan",
+        campus = "Universitas Negeri Semarang",
+        focus = "Android development",
+        alsoInto = listOf("networking", "hardware", "mikrokontroler", "backend"),
+        learning = listOf("Kotlin Multiplatform", "Compose", "Golang", "OpenGL"),
+        openTo = listOf("magang Android", "kolaborasi", "project iseng yang serius"),
+    )
 
-    for me.IsCurious() {
-        me.Learn()
-        me.Build()
-        me.Ngeteh() // wajib, bukan opsional
+    while (me.isCurious()) {
+        me.learn()
+        me.build()
+        me.ngeteh() // wajib, bukan opsional
     }
 }
 ```
@@ -116,10 +124,12 @@ flowchart LR
 
 ```text
 PID   TASK                              STATE      NOTE
-001   SeduhPoint (Go + MySQL)           running    semester ini
-002   ngulik networking & hardware      running    hobi yang nggak pernah selesai
-003   tugas kuliah                      running    priority: realtime
-004   tidur cukup                       sleeping   segmentation fault
+001   mendalami Android (Kotlin)        running    fokus utama
+002   StudyFlow (KMP + FastAPI)         running    maintained
+003   SeduhPoint (Go + MySQL)           running    semester ini
+004   ngulik networking & hardware      running    hobi yang nggak pernah selesai
+005   tugas kuliah                      running    priority: realtime
+006   tidur cukup                       sleeping   segmentation fault
 ```
 
 <br/>
@@ -129,8 +139,8 @@ PID   TASK                              STATE      NOTE
 <p align="center"><b>Bahasa</b></p>
 
 <p align="center">
-  <img src="assets/go.svg" alt="Go" width="92" />
   <img src="assets/kotlin.svg" alt="Kotlin" width="92" />
+  <img src="assets/go.svg" alt="Go" width="92" />
   <img src="assets/cpp.svg" alt="C++" width="92" />
   <img src="assets/javascript.svg" alt="JavaScript" width="92" />
   <img src="assets/python.svg" alt="Python" width="92" />
