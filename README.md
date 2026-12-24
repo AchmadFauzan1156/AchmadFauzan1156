@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp" />
-  <img src="assets/header-light.webp" alt="Achmad Fauzan - packets in, insights out. My sumo robot pushes the letters of my name into place." width="100%" />
+  <img src="assets/header-light.webp" alt="Achmad Fauzan - packets in, insights out. My sumo robot drives across an empty ring and leaves my name behind it." width="100%" />
 </picture>
 </p>
 
