@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="SeduhPoint: Point of sale for a multi-branch coffee shop. No loyalty point is spent twice.">
+  <title>SeduhPoint</title>
+  <style>
+    :root{--card:#f5f5f7;--ink:#1d1d1f;--mute:#5f5f65;--line:#c7c7cc;--face:#fff;--blue:#0071e3;--amber:#f59e0b;--steel:#a1a1a6}
+    @media (prefers-color-scheme:dark){:root{--card:#161b22;--ink:#f0f6fc;--mute:#9da7b3;--line:#3d444d;--face:#0d1117;--blue:#4493f8;--amber:#f5b53d;--steel:#6e7681}}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+    .t{font-size:22px;font-weight:650;fill:var(--ink)}.d{font-size:15px;fill:var(--mute)}.s{font-size:13px;fill:var(--mute)}
+    .face{fill:var(--face);stroke:var(--line);stroke-width:1.5}.ln{fill:var(--line)}.bl{fill:var(--blue)}.am{fill:var(--amber)}
+    .s,.n{text-anchor:middle}.n{font-size:30px;font-weight:700;fill:var(--ink)}.ok{font-size:15px;font-weight:600;text-anchor:middle;fill:var(--blue)}.no{font-size:15px;font-weight:600;text-anchor:middle;fill:var(--mute)}
+    .q1,.q2,.r1,.r2,.w,.n1,.n0,.sh,.lk{animation:8s ease-in-out infinite}
+    .n1{opacity:0;animation-name:n1}.n0{animation-name:n0}.r1{animation-name:n0}.r2{animation-name:r2}.w{opacity:0;animation-name:w}
+    .q1{opacity:0;animation-name:q1}.q2{opacity:0;animation-name:q2}.sh{animation-name:sh}
+    @keyframes q1{0%,8%{opacity:0;transform:none}10%{opacity:1;transform:none}20%{opacity:1;transform:translateX(56px)}22%,100%{opacity:0;transform:translateX(56px)}}
+    @keyframes q2{0%,8%{opacity:0;transform:none}10%{opacity:1;transform:none}20%{opacity:1;transform:translateX(-34px)}54%{opacity:1;transform:translateX(-34px)}60%{opacity:1;transform:translateX(-56px)}62%,100%{opacity:0;transform:translateX(-56px)}}
+    @keyframes sh{0%,20%{transform:translateY(-6px)}25%,50%{transform:none}55%,100%{transform:translateY(-6px)}}
+    @keyframes n1{0%,36%{opacity:1}40%,96%{opacity:0}100%{opacity:1}}
+    @keyframes n0{0%,36%{opacity:0}41%,95%{opacity:1}100%{opacity:0}}
+    @keyframes w{0%,22%{opacity:0}26%,52%{opacity:1}56%,100%{opacity:0}}
+    @keyframes r2{0%,62%{opacity:0}67%,95%{opacity:1}100%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect x=".75" y=".75" width="398.5" height="298.5" rx="20" fill="var(--card)" stroke="var(--line)" stroke-opacity=".6" stroke-width="1.5"/>
+  <rect class="face" x="32" y="52" width="82" height="58" rx="9"/><rect class="bl" x="44" y="64" width="58" height="10" rx="4"/><rect class="ln" x="44" y="82" width="36" height="8" rx="4"/><path d="M50 118H96" stroke="var(--line)" stroke-width="7" stroke-linecap="round"/>
+  <rect class="face" x="286" y="52" width="82" height="58" rx="9"/><rect class="am" x="298" y="64" width="58" height="10" rx="4"/><rect class="ln" x="298" y="82" width="36" height="8" rx="4"/><path d="M304 118H350" stroke="var(--line)" stroke-width="7" stroke-linecap="round"/>
+  <text class="s" x="73" y="40">Cashier A</text><text class="s" x="327" y="40">Cashier B</text>
+  <path d="M122 82H148M252 82H278" stroke="var(--line)" stroke-width="3" stroke-linecap="round"/>
+  <rect class="face" x="152" y="60" width="96" height="92" rx="16"/>
+  <path class="sh" d="M190 60V50a10 10 0 0 1 20 0V60" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+  <rect x="180" y="54" width="40" height="26" rx="7" fill="var(--ink)"/><circle cx="200" cy="67" r="4" fill="var(--face)"/>
+  <text class="n n1" x="200" y="116">13</text><text class="n n0" x="200" y="116">0</text><text class="s" x="200" y="138">points</text>
+  <circle class="q1 bl" cx="122" cy="82" r="7"/><circle class="q2 am" cx="278" cy="82" r="7"/>
+  <text class="ok r1" x="73" y="152">Spends 13</text><text class="no w" x="327" y="152">Waits</text><text class="no r2" x="327" y="152">0 left</text>
+  <text class="t" x="24" y="228">SeduhPoint</text>
+  <text class="d" x="24" y="254">Point of sale for a multi-branch coffee</text>
+  <text class="d" x="24" y="275">shop. No loyalty point is spent twice.</text>
+</svg>
