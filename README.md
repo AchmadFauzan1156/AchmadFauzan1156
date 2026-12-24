@@ -1,12 +1,14 @@
 <p>
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/header-dark-still.webp" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-light-still.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp" />
   <img src="assets/header-light.webp" alt="Achmad Fauzan - packets in, insights out. My sumo robot drives across an empty ring and leaves my name behind it." width="100%" />
 </picture>
 </p>
 
 <p align="center">
-  <a href="https://achmadfauzan1156.my.id/en"><img src="assets/terminal.svg" alt="$ whoami: informatics student at UNNES, Indonesia. $ cat focus.txt: Android, backend, the occasional robot. $ open achmadfauzan1156.my.id" width="680" /></a>
+  <a href="https://achmadfauzan1156.my.id/en"><img src="assets/terminal.svg" alt="$ whoami: informatics student at UNNES, Indonesia. $ cat focus.txt: Android, backend, the occasional robot. $ open achmadfauzan1156.my.id" width="440" /></a>
 </p>
 
 <p align="center">
@@ -18,25 +20,35 @@
 
 ## `$ ls ~/projects`
 
-<a href="https://achmadfauzan1156.my.id/en/projects/studyflow"><img align="right" src="assets/studyflow.webp" alt="Screen recording of StudyFlow: a note opened on a phone, then on Windows, then in dark mode" width="440" /></a>
+<a href="https://achmadfauzan1156.my.id/en/projects/studyflow">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/studyflow-still.webp" />
+  <img align="right" src="assets/studyflow.webp" alt="Screen recording of StudyFlow: a note opened on a phone, then on Windows, then in dark mode" width="360" />
+</picture>
+</a>
 
 ### [StudyFlow](https://github.com/AchmadFauzan1156/StudyFlow)
 
-My lecture notes and deadlines were spread over several apps, and some only opened with a signal. So I wrote one that saves to the device first and syncs later.
+My lecture notes and deadlines were spread over several apps, and some only opened with an internet connection. So I built one on my own that saves to the device first and syncs later.
 
 If edits from two devices clash, StudyFlow shows both versions and lets you pick.
 
-`Kotlin Multiplatform, Compose, FastAPI, PostgreSQL`
+`Kotlin Multiplatform, Compose, Room, FastAPI, PostgreSQL`
 
 [Download for Android or Windows](https://github.com/AchmadFauzan1156/StudyFlow/releases/latest)
 
 <br clear="both"/>
 
-<a href="https://achmadfauzan1156.my.id/en/projects/seduhpoint"><img align="right" src="assets/seduhpoint.webp" alt="Screen recording of SeduhPoint: a cashier finds a member, redeems 5 points, and prints the receipt" width="440" /></a>
+<a href="https://achmadfauzan1156.my.id/en/projects/seduhpoint">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/seduhpoint-still.webp" />
+  <img align="right" src="assets/seduhpoint.webp" alt="Screen recording of SeduhPoint: a cashier redeems 5 points for a member and prints the receipt" width="360" />
+</picture>
+</a>
 
 ### [SeduhPoint](https://github.com/AchmadFauzan1156/SeduhPoint)
 
-Point of sale and member points for a coffee shop with several branches. The balance is locked during payment, so two cashiers can't spend the same points.
+Coursework: a point-of-sale system with member points for a coffee shop with several branches. The balance is locked during payment, so two cashiers can't spend the same points.
 
 `Go, MySQL, server-rendered HTML`
 
@@ -44,16 +56,18 @@ Point of sale and member points for a coffee shop with several branches. The bal
 
 <br clear="both"/>
 
-<a href="https://achmadfauzan1156.my.id/en/projects/robot-sumo-500g"><picture>
+<a href="https://achmadfauzan1156.my.id/en/projects/robot-sumo-500g">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/robot-dark-still.webp" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/robot-light-still.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/robot-dark.webp" />
   <img align="right" src="assets/robot-light.webp" alt="3D model of the sumo robot coming apart into its cover, circuit board, wheels, and front plate" width="360" />
-</picture></a>
+</picture>
+</a>
 
 ### [500 g sumo robot](https://github.com/AchmadFauzan1156/sumo-bot-500gr)
 
-My first robot, thrown together with a friend, reached the top 32 at Technocorner 2025. This time I designed the body and the circuit board first.
-
-It weighs 443 g on paper. I haven't built or tested it yet.
+My first robot, built with a friend, reached the top 32 at Technocorner 2025. This is my next one: the body and circuit board are designed, at 443 g on paper, but it isn't built or tested yet.
 
 `Fusion 360, ESP32-C3`
 
@@ -64,7 +78,7 @@ Also: [NovaDock](https://github.com/AchmadFauzan1156/NovaDock), a Windows dock i
 ## `$ history`
 
 <table>
-  <tr><td><code>Jan&#8209;Jul&nbsp;2027</code></td><td>Fullstack mobile apps developer intern, Crocodic Academy</td></tr>
+  <tr><td><code>Jan&#8209;Jul&nbsp;2027</code></td><td>Incoming fullstack mobile apps developer intern, Crocodic Academy</td></tr>
   <tr><td><code>2026</code></td><td>Third place and gold medal, PKM-GFT student creativity program</td></tr>
   <tr><td><code>2025&#8209;2026</code></td><td>Deputy head of the Networking Division, I-Secret UNNES</td></tr>
   <tr><td><code>2024&#8209;2028</code></td><td>Informatics, Universitas Negeri Semarang</td></tr>
@@ -78,7 +92,7 @@ Also: [NovaDock](https://github.com/AchmadFauzan1156/NovaDock), a Windows dock i
   <img src="assets/python.svg" alt="Python" width="92" />
   <img src="assets/javascript.svg" alt="JavaScript" width="92" />
   <img src="assets/cpp.svg" alt="C++" width="92" />
-  <img src="assets/esp32.svg" alt="ESP32" width="92" /><br/>
+  <img src="assets/esp32.svg" alt="ESP32" width="92" />
   <img src="assets/fastapi.svg" alt="FastAPI" width="92" />
   <img src="assets/express.svg" alt="Express" width="92" />
   <img src="assets/postgresql.svg" alt="PostgreSQL" width="92" />
@@ -94,6 +108,8 @@ Also: [NovaDock](https://github.com/AchmadFauzan1156/NovaDock), a Windows dock i
 
 <p>
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/footer-dark-still.webp" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/footer-light-still.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.webp" />
   <img src="assets/footer-light.webp" alt="My sumo robot pushes exit 0 out of the ring. Thanks for stopping by." width="100%" />
 </picture>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 196" width="680" height="196" role="img" aria-label="$ whoami: informatics student, backend and Android developer. $ cat focus.txt: Android and backend. $ open achmadfauzan1156.my.id.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 196" width="440" height="196" role="img" aria-label="$ whoami: informatics student, backend and Android developer. $ cat focus.txt: Android and backend. $ open achmadfauzan1156.my.id.">
   <title>$ whoami - informatics student, backend and Android developer</title>
   <style>
     text{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:16px}
@@ -12,7 +12,7 @@
     @keyframes blink{0%{opacity:1}50%,100%{opacity:0}}
     @media (prefers-reduced-motion:reduce){.l{opacity:1;animation:none}.cur{opacity:1;animation:none}}
   </style>
-  <rect width="680" height="196" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect width="440" height="196" rx="10" fill="#0d1117" stroke="#30363d"/>
   <circle cx="20" cy="18" r="5" fill="#f85149"/><circle cx="38" cy="18" r="5" fill="#d29922"/><circle cx="56" cy="18" r="5" fill="#3fb950"/>
   <text class="l l1 p" x="20" y="58">$ whoami</text>
   <text class="l l2 o" x="20" y="82">informatics student @ UNNES, Indonesia</text>
