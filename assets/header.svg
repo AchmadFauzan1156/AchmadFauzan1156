@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Achmad Fauzan - packets in, insights out">
-  <title>Achmad Fauzan - packets in, insights out</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Achmad Fauzan, pengembang backend dan Android">
+  <title>Achmad Fauzan, pengembang backend dan Android</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#0d1117"/>
@@ -15,5 +15,5 @@
   </style>
   <path fill="url(#bg)" d="M0 0H1200V160C1050 205 900 130 750 150S450 210 300 180 100 140 0 165Z"/>
   <text class="fade" x="600" y="88" text-anchor="middle" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#e6edf3">Achmad Fauzan</text>
-  <text class="fade sub" x="600" y="124" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#e6edf3" fill-opacity=".85">packets in · insights out</text>
+  <text class="fade sub" x="600" y="128" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#e6edf3" fill-opacity=".85">Pengembang backend dan Android</text>
 </svg>
