@@ -1,4 +1,9 @@
-<img src="assets/header.svg" alt="Achmad Fauzan - packets in, insights out" width="100%">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.webp" />
+  <img src="assets/header-light.webp" alt="Achmad Fauzan - packets in, insights out. My sumo robot pushes the letters of my name into place." width="100%" />
+</picture>
+</p>
 
 <p align="center">
   <a href="https://achmadfauzan1156.my.id/en"><img src="assets/terminal.svg" alt="$ whoami: informatics student at UNNES, Indonesia. $ cat focus.txt: Android, backend, the occasional robot. $ open achmadfauzan1156.my.id" width="680" /></a>
@@ -86,3 +91,10 @@ Also: [NovaDock](https://github.com/AchmadFauzan1156/NovaDock), a Windows dock i
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AchmadFauzan1156/AchmadFauzan1156/output/snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/AchmadFauzan1156/AchmadFauzan1156/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
 </picture>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.webp" />
+  <img src="assets/footer-light.webp" alt="My sumo robot pushes exit 0 out of the ring. Thanks for stopping by." width="100%" />
+</picture>
+</p>
