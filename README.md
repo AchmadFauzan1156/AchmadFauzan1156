@@ -26,7 +26,7 @@ My lecture notes and deadlines were spread over several apps, and some only open
 
 If edits from two devices clash, StudyFlow shows both versions and lets you pick.
 
-Kotlin Multiplatform, Compose, Room, FastAPI, PostgreSQL
+`Kotlin Multiplatform, Compose, FastAPI, PostgreSQL`
 
 [Download for Android or Windows](https://github.com/AchmadFauzan1156/StudyFlow/releases/latest)
 
@@ -38,7 +38,7 @@ Kotlin Multiplatform, Compose, Room, FastAPI, PostgreSQL
 
 Point of sale and member points for a coffee shop with several branches. The balance is locked during payment, so two cashiers can't spend the same points.
 
-Go, MySQL, server-rendered HTML
+`Go, MySQL, server-rendered HTML`
 
 [Try it with two cashiers](https://achmadfauzan1156.my.id/en/projects/seduhpoint#two-cashiers)
 
@@ -55,7 +55,7 @@ My first robot, thrown together with a friend, reached the top 32 at Technocorne
 
 It weighs 443 g on paper. I haven't built or tested it yet.
 
-Fusion 360, ESP32-C3
+`Fusion 360, ESP32-C3`
 
 <br clear="both"/>
 
@@ -63,16 +63,16 @@ Also: [NovaDock](https://github.com/AchmadFauzan1156/NovaDock), a Windows dock i
 
 ## `$ history`
 
-```text
-2027  Jan-Jul   Fullstack mobile apps developer intern, Crocodic Academy
-2026            Third place and gold medal, PKM-GFT student creativity program
-2025-2026       Deputy head of the Networking Division, I-Secret UNNES
-2024-2028       Informatics, Universitas Negeri Semarang
-```
+<table>
+  <tr><td><code>Jan&#8209;Jul&nbsp;2027</code></td><td>Fullstack mobile apps developer intern, Crocodic Academy</td></tr>
+  <tr><td><code>2026</code></td><td>Third place and gold medal, PKM-GFT student creativity program</td></tr>
+  <tr><td><code>2025&#8209;2026</code></td><td>Deputy head of the Networking Division, I-Secret UNNES</td></tr>
+  <tr><td><code>2024&#8209;2028</code></td><td>Informatics, Universitas Negeri Semarang</td></tr>
+</table>
 
 ## `$ ls ~/toolbox`
 
-<p>
+<p align="center">
   <img src="assets/kotlin.svg" alt="Kotlin" width="92" />
   <img src="assets/go.svg" alt="Go" width="92" />
   <img src="assets/python.svg" alt="Python" width="92" />
